@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Fitness - Your Ultimate Fitness Companion</title>
+  
+  
+  <meta name="description" content="Your Ultimate Fitness Companion - Premium Gym & Training Experience">
+  <meta name="keywords" content="fitness, gym, training, workout, classes, personal trainer">
+  
+  
+  <link rel="icon" type="image/png" href="images/favicon-apex.png">
+  
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="container">
+      <nav class="d-flex align-items-center justify-content-between" style="height: 64px;">
+        
+        
+        <a href="#" class="d-flex align-items-center gap-1 text-decoration-none">
+          <img src="images/logo-red.png" alt="Apex" class="logo">
+          <span class="text-white fs-5 tracking-tighter" style="font-family: 'Syncopate', sans-serif; font-weight: 700;">APEX.</span>
+        </a>
+        
+        
+        <div class="d-none d-md-flex align-items-center gap-4">
+          <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+          <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Pricing</a>
+          <a href="#classes" class="nav-link" data-i18n="nav.classes">Classes</a>
+          <a href="#trainers" class="nav-link" data-i18n="nav.trainers">Trainers</a>
+          <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+          
+          
+          <div class="lang-dropdown">
+            <button class="nav-link lang-btn border-0 bg-transparent">EN</button>
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item lang-option active" data-lang="en">English</button>
+              <div class="lang-dropdown-divider"></div>
+              <button class="lang-dropdown-item lang-option" data-lang="ar">العربية</button>
+            </div>
+          </div>
+
+          
+          <!-- Profile/Login Section -->
+          <div id="profileHeaderSection" style="position: relative;">
+            <a href="login.html" id="loginLink" class="profile-link ms-2" title="Login / Sign Up">
+              <svg class="profile-icon-svg" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 4-7 8-7s8 3 8 7" />
+              </svg>
+            </a>
+            <button id="profileIconBtn" class="profile-link ms-2" style="display: none; background: none; border: none; cursor: pointer; padding: 0;">
+              <i class="bi bi-person-circle" style="font-size: 24px; color: white;"></i>
+            </button>
+            <div id="profileDropdown" class="profile-dropdown-menu" style="display: none; position: absolute; top: 110%; right: 0; background: rgba(0, 0, 0, 0.95); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; min-width: 180px; z-index: 1000;">
+              <a href="profile.html" style="display: block; padding: 12px 20px; color: white; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                <span id="navUsername" style="font-weight: 700;"></span>
+                <span style="opacity: .6;">Profile</span>
+              </a>
+              <button id="logoutHeaderBtn" style="display: block; width: 100%; padding: 12px 20px; background: none; border: none; color: #ff0000; text-align: left; cursor: pointer; font-size: 0.9rem;">Logout</button>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="d-flex d-md-none align-items-center gap-3">
+          
+          <div class="lang-dropdown">
+            <button class="nav-link lang-btn border-0 bg-transparent">EN</button>
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item lang-option active" data-lang="en">EN</button>
+              <div class="lang-dropdown-divider"></div>
+              <button class="lang-dropdown-item lang-option" data-lang="ar">AR</button>
+            </div>
+          </div>
+
+          <button id="mobileMenuBtn" class="btn text-white p-0 border-0">
+            <i class="bi bi-list" style="font-size: 28px;"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="sticky-social-sidebar d-none d-lg-flex" id="socialSidebar">
+    <a href="#" class="social-sidebar-link" title="Facebook">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9 22V11H6V8h3V5.5C9 2.5 10.5 1 13.5 1c1 0 2 .1 2.5.2v2.9h-1.8c-1.3 0-1.7.6-1.7 1.7V8h3.4l-.4 3h-3v11H9z" fill="currentColor"/>
+      </svg>
+    </a>
+    <a href="#" class="social-sidebar-link" title="Instagram"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="social-sidebar-link" title="TikTok"><i class="bi bi-tiktok"></i></a>
+    <a href="#" class="social-sidebar-link" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+  </div>
+
+  
+  <div id="mobileBackdrop" class="mobile-backdrop"></div>
+
+  
+  <div id="mobileMenu" class="mobile-menu">
+    
+    <div class="d-flex align-items-center justify-content-between p-4 border-bottom" style="border-color: rgba(255,255,255,0.05);">
+      <div class="d-flex align-items-center gap-1">
+        <img src="images/logo-red.png" alt="Apex" style="height: 32px;">
+        <span class="text-white fs-6 tracking-tighter" style="font-family: 'Syncopate', sans-serif; font-weight: 700;">APEX.</span>
+      </div>
+      <button id="mobileMenuClose" class="btn text-white p-0 border-0">
+        <i class="bi bi-x" style="font-size: 28px;"></i>
+      </button>
+    </div>
+    
+    
+    <div class="p-4 border-bottom" style="border-color: rgba(255,255,255,0.05);">
+      <p class="text-accent font-black mb-3" style="font-size: 10px; letter-spacing: 0.3em;" data-i18n="nav.account">ACCOUNT</p>
+      <a href="login.html" class="d-flex align-items-center gap-3 text-white text-decoration-none p-2" style="background: rgba(255,255,255,0.03); border-radius: 12px;">
+        <div class="profile-link" style="width: 40px; height: 40px; margin: 0;">
+          <svg class="profile-icon-svg" viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 20c0-4 4-7 8-7s8 3 8 7" />
+          </svg>
+        </div>
+        <div>
+          <div class="font-black" style="font-size: 0.9rem; letter-spacing: 0.05em;">LOGIN / SIGNUP</div>
+          <div style="font-size: 0.7rem; opacity: 0.5;">Access your elite dashboard</div>
+        </div>
+      </a>
+    </div>
+
+    
+    <div class="p-4">
+      <p class="text-accent font-black mb-4" style="font-size: 10px; letter-spacing: 0.3em;" data-i18n="nav.navigation">NAVIGATION</p>
+      <div class="d-flex flex-column gap-4">
+        <a href="#about" class="mobile-nav-link text-white font-black text-decoration-none" style="font-size: 2rem; letter-spacing: -0.05em; font-style: italic;" data-i18n="nav.about">About</a>
+        <a href="#pricing" class="mobile-nav-link text-white font-black text-decoration-none" style="font-size: 2rem; letter-spacing: -0.05em; font-style: italic;" data-i18n="nav.pricing">Pricing</a>
+        <a href="#classes" class="mobile-nav-link text-white font-black text-decoration-none" style="font-size: 2rem; letter-spacing: -0.05em; font-style: italic;" data-i18n="nav.classes">Classes</a>
+        <a href="#trainers" class="mobile-nav-link text-white font-black text-decoration-none" style="font-size: 2rem; letter-spacing: -0.05em; font-style: italic;" data-i18n="nav.trainers">Trainers</a>
+        <a href="#contact" class="mobile-nav-link text-white font-black text-decoration-none" style="font-size: 2rem; letter-spacing: -0.05em; font-style: italic;" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+    
+    
+    <div class="p-4 border-top mt-auto" style="border-color: rgba(255,255,255,0.05); background: rgba(39,39,42,0.2);">
+      <p class="font-black mb-3" style="font-size: 10px; color: rgba(255,255,255,0.3); letter-spacing: 0.3em;" data-i18n="nav.followUs">FOLLOW US</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-white" style="opacity: 0.6; transition: all 0.3s;">
+          <i class="bi bi-facebook" style="font-size: 20px;"></i>
+        </a>
+        <a href="#" class="text-white" style="opacity: 0.6; transition: all 0.3s;">
+          <i class="bi bi-instagram" style="font-size: 20px;"></i>
+        </a>
+        <a href="#" class="text-white" style="opacity: 0.6; transition: all 0.3s;">
+          <i class="bi bi-tiktok" style="font-size: 20px;"></i>
+        </a>
+        <a href="#" class="text-white" style="opacity: 0.6; transition: all 0.3s;">
+          <i class="bi bi-twitter" style="font-size: 20px;"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  
+  <section class="hero-section">
+    <div class="hero-bg" style="background-image: url('images/hero-bg.jpg');"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="container hero-content">
+      <div class="text-center px-3">
+        
+        <h1 class="hero-title fade-in">
+          <span data-i18n="hero.title">START YOUR JOURNEY</span>
+          <span class="text-outline" data-i18n="hero.subtitle">TODAY</span>
+        </h1>
+        
+        
+        <p class="hero-description fade-in delay-100" data-i18n="hero.description">
+          Apex is a gym in the centre of Prague. Come join us and start getting closer to your dream body.
+        </p>
+        
+        
+        <a id="joinNowBtn" href="login.html" class="btn-primary join-now-action fade-in delay-200" data-i18n="hero.cta">JOIN NOW</a>
+        
+        
+        <div class="stats-grid mt-5 pt-5">
+          <div class="stat-card visible-on-scroll">
+            <div class="stat-number" data-count="1250">0</div>
+            <div class="stat-label" data-i18n="hero.members">MEMBERS</div>
+          </div>
+          
+          <div class="stat-card visible-on-scroll">
+            <div class="stat-number" data-count="500">0</div>
+            <div class="stat-label" data-i18n="hero.equipment">EQUIPMENT</div>
+          </div>
+          
+          <div class="stat-card visible-on-scroll">
+            <div class="stat-number" data-count="15">0</div>
+            <div class="stat-label" data-i18n="hero.trainers">TRAINERS</div>
+          </div>
+          
+          <div class="stat-card visible-on-scroll">
+            <div class="stat-number" data-count="25">0</div>
+            <div class="stat-label" data-i18n="hero.classes">CLASSES</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        
+        
+        <div class="col-lg-6 order-2 order-lg-1">
+          <div class="visible-on-scroll">
+            <p class="section-label" data-i18n="about.label">ABOUT APEX</p>
+            <h2 class="section-title mb-4" data-i18n="about.title">WE ARE THE BEST GYM IN PRAGUE</h2>
+          </div>
+          
+          <div class="visible-on-scroll">
+            <p class="text-secondary mb-4" style="line-height: 1.75; font-size: 1rem;" data-i18n="about.description">
+              We are dedicated to providing the best fitness experience with state-of-the-art equipment and expert trainers. Our facility is designed to push you beyond your limits and help you achieve the results you've always dreamed of.
+            </p>
+          </div>
+          
+          <div class="visible-on-scroll">
+            <a href="#" class="d-inline-flex align-items-center gap-3 text-accent text-decoration-none font-black" style="font-size: 0.875rem; letter-spacing: 0.1em; border-bottom: 2px solid var(--accent); padding-bottom: 4px;">
+              <span data-i18n="about.cta">LEARN MORE</span>
+              <span style="font-size: 1.25rem;">→</span>
+            </a>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-6 order-1 order-lg-2">
+          <div class="about-image-wrapper visible-on-scroll">
+            <div class="about-image-border"></div>
+            <img src="images/hero-apex-coming-soon.jpg" alt="About Us" class="about-image">
+            <div class="about-gradient"></div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="trainers" class="section">
+    <div class="container">
+      
+      
+      <div class="text-center text-md-end mb-5 visible-on-scroll">
+        <p class="section-label" data-i18n="trainers.label">APEX</p>
+        <h2 class="section-title" data-i18n="trainers.title">OUR TRAINERS</h2>
+      </div>
+      
+      
+      <div class="card-grid" id="trainersGrid"></div>
+    </div>
+  </section>
+
+  
+  <section id="classes" class="section">
+    <div class="container">
+      
+      
+      <div class="text-center text-md-start mb-5 visible-on-scroll">
+        <p class="section-label" data-i18n="classes.label">APEX</p>
+        <h2 class="section-title" data-i18n="classes.title">OUR CLASSES</h2>
+      </div>
+      
+      
+      <div class="card-grid" id="classesGrid"></div>
+    </div>
+  </section>
+  
+  <section id="pricing" class="section" style="background: #050505;">
+    <div class="container">
+      
+      
+      <div class="text-center mb-5 visible-on-scroll">
+        <p class="section-label" data-i18n="pricing.label">PRICING PLANS</p>
+        <h2 class="section-title" data-i18n="pricing.title">CHOOSE YOUR PLAN</h2>
+      </div>
+      
+      
+      <div class="pricing-grid" id="pricingGrid"></div>
+    </div>
+  </section>
+
+  
+  <section class="section">
+    <div class="container">
+      
+      
+      <div class="text-center mb-5 visible-on-scroll">
+        <p class="section-label" data-i18n="why.label">WHY CHOOSE US</p>
+        <h2 class="section-title" data-i18n="why.title">PUSH YOUR LIMITS</h2>
+      </div>
+      
+      
+      <div class="features-grid">
+        
+        
+        <div class="feature-item visible-on-scroll">
+          <div class="feature-icon-wrapper">
+            <i class="bi bi-heart-pulse feature-icon"></i>
+          </div>
+          <div>
+            <h3 class="feature-title" data-i18n="why.feature1.title">TRUE GYM ATMOSPHERE</h3>
+            <p class="feature-description" data-i18n="why.feature1.desc">
+              Whether you're a beginner or a seasoned athlete, you'll feel at home in our inclusive and welcoming environment.
+            </p>
+          </div>
+        </div>
+        
+        
+        <div class="feature-item visible-on-scroll">
+          <div class="feature-icon-wrapper">
+            <i class="bi bi-lightning-charge feature-icon"></i>
+          </div>
+          <div>
+            <h3 class="feature-title" data-i18n="why.feature2.title">ALL KINDS OF EQUIPMENT</h3>
+            <p class="feature-description" data-i18n="why.feature2.desc">
+              Our gym is fully equipped with all the latest and greatest fitness equipment. From cardio machines to free weights.
+            </p>
+          </div>
+        </div>
+        
+        
+        <div class="feature-item visible-on-scroll">
+          <div class="feature-icon-wrapper">
+            <i class="bi bi-people feature-icon"></i>
+          </div>
+          <div>
+            <h3 class="feature-title" data-i18n="why.feature3.title">EXPERIENCED TRAINERS</h3>
+            <p class="feature-description" data-i18n="why.feature3.desc">
+              Our trainers are truly amazing! With years of experience and a passion for fitness, they are dedicated to helping you.
+            </p>
+          </div>
+        </div>
+        
+        
+        <div class="feature-item visible-on-scroll">
+          <div class="feature-icon-wrapper">
+            <i class="bi bi-trophy feature-icon"></i>
+          </div>
+          <div>
+            <h3 class="feature-title" data-i18n="why.feature4.title">PROFESSIONAL-FRIENDLY</h3>
+            <p class="feature-description" data-i18n="why.feature4.desc">
+              Our gym is proud to be a home away from home for many professional athletes. We provide the best possible facilities.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="section" style="background: #050505;">
+    <div class="container">
+      <div class="contact-grid">
+        
+        
+        <div class="reveal-left">
+          <div class="mb-5">
+            <p class="section-label" data-i18n="contact.label">GET IN TOUCH</p>
+            <h2 class="section-title" data-i18n="contact.title">CONTACT US</h2>
+          </div>
+          
+          <div class="contact-items mb-5">
+            
+            <div class="contact-item visible-on-scroll transition-delay-100">
+              <div class="contact-icon-wrapper">
+                <i class="bi bi-telephone contact-icon"></i>
+              </div>
+              <div>
+                <p class="contact-label" data-i18n="contact.phone">Phone</p>
+                <p class="contact-value">+420 728 458 590</p>
+              </div>
+            </div>
+            
+            <div class="contact-item visible-on-scroll transition-delay-200">
+              <div class="contact-icon-wrapper">
+                <i class="bi bi-envelope contact-icon"></i>
+              </div>
+              <div>
+                <p class="contact-label" data-i18n="contact.email">Email</p>
+                <p class="contact-value">info@apex.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-item visible-on-scroll transition-delay-300">
+              <div class="contact-icon-wrapper">
+                <i class="bi bi-geo-alt contact-icon"></i>
+              </div>
+              <div>
+                <p class="contact-label" data-i18n="contact.address">Address</p>
+                <p class="contact-value">121 Maple Street Newark, NJ 07102</p>
+              </div>
+            </div>
+            
+            <div class="contact-item visible-on-scroll transition-delay-400">
+              <div class="contact-icon-wrapper">
+                <i class="bi bi-clock contact-icon"></i>
+              </div>
+              <div>
+                <p class="contact-label" data-i18n="contact.hours">Hours</p>
+                <p class="contact-value" data-i18n="contact.mon_sat">Mon - Sat: 8AM - 20PM</p>
+                <p class="contact-value" data-i18n="contact.sun">Sun: Closed</p>
+              </div>
+            </div>
+            
+          </div>
+          
+          <button class="btn-primary visible-on-scroll transition-delay-500" data-i18n="contact.send">Send Message</button>
+        </div>
+        
+        
+        <div class="reveal-right">
+          <div class="map-wrapper">
+            <div class="map-border"></div>
+            <iframe
+              class="map-iframe"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1234567890!2d-74.1234567!3d40.7234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a1234567%3A0x1234567890abcdef!2s121%20Maple%20Street%2C%20Newark%2C%20NJ%2007102!5e0!3m2!1sen!2sus!4v1234567890"
+              allowfullscreen
+              loading="lazy"
+              style="border: 0;">
+            </iframe>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="footer-bg-decoration"></div>
+    
+    <div class="container footer-content">
+      <div class="footer-grid">
+        
+        
+        <div class="footer-brand">
+          <a href="#" class="d-flex align-items-center gap-1 text-decoration-none mb-4">
+            <img src="images/logo-red.png" alt="Apex" class="logo" style="height: 36px;">
+            <span class="text-white fs-5 tracking-tighter" style="font-family: 'Syncopate', sans-serif; font-weight: 700;">APEX.</span>
+          </a>
+          <p class="text-secondary mb-4" style="font-size: 0.875rem; line-height: 1.75;" data-i18n="footer.description">
+            The premier fitness destination in Prague. We provide elite equipment, world-class trainers, and a community that pushes you to be your absolute best.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="#" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 22V11H6V8h3V5.5C9 2.5 10.5 1 13.5 1c1 0 2 .1 2.5.2v2.9h-1.8c-1.3 0-1.7.6-1.7 1.7V8h3.4l-.4 3h-3v11H9z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link">
+              <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i class="bi bi-youtube"></i>
+            </a>
+            <a href="#" class="social-link">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+          </div>
+        </div>
+        
+        
+        <div class="footer-links-wrapper">
+          
+          
+          <div>
+            <h4 class="footer-heading" data-i18n="footer.navigation">NAVIGATION</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item">
+                <a href="#about" class="footer-link" data-i18n="footer.about">About Us</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#pricing" class="footer-link" data-i18n="nav.pricing">Pricing</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#gallery" class="footer-link" data-i18n="nav.gallery">Gallery</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#trainers" class="footer-link" data-i18n="nav.trainers">Trainers</a>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <div>
+            <h4 class="footer-heading" data-i18n="footer.services">SERVICES</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.personal_training">Personal Training</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.group_classes">Group Classes</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.nutrition">Nutrition Plans</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.membership">APEX Membership</a>
+              </li>
+            </ul>
+          </div>
+          
+          
+          <div>
+            <h4 class="footer-heading" data-i18n="footer.legal">LEGAL</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.terms">Terms of Service</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.privacy">Privacy Policy</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="#" class="footer-link" data-i18n="footer.cookie">Cookie Policy</a>
+              </li>
+            </ul>
+          </div>
+          
+        </div>
+        
+        
+        <div class="footer-newsletter">
+          <h4 class="footer-heading" data-i18n="footer.newsletter">NEWSLETTER</h4>
+          <p class="text-secondary mb-4" style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;" data-i18n="footer.newsletter_desc">
+            Get APEX training tips & updates.
+          </p>
+          <div class="position-relative mb-4">
+            <input 
+              type="email" 
+              class="newsletter-input" 
+              data-i18n-placeholder="footer.email_placeholder"
+              placeholder="YOUR EMAIL"
+            >
+            <button class="position-absolute top-50 end-0 translate-middle-y btn p-0 border-0 text-accent">
+              <i class="bi bi-arrow-right" style="font-size: 20px;"></i>
+            </button>
+          </div>
+          <div class="d-flex flex-column gap-2 pt-3">
+            <div class="d-flex align-items-center gap-2 text-secondary">
+              <i class="bi bi-telephone text-accent" style="font-size: 14px;"></i>
+              <span style="font-size: 10px; font-weight: 900; letter-spacing: 0.1em;">+420 728 458 590</span>
+            </div>
+            <div class="d-flex align-items-center gap-2 text-secondary">
+              <i class="bi bi-envelope text-accent" style="font-size: 14px;"></i>
+              <span style="font-size: 10px; font-weight: 900; letter-spacing: 0.1em;">INFO@APEX.COM</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      
+      <div class="footer-bottom">
+        <p class="copyright">
+          © <span id="currentYear">2026</span> APEX GYM. <span data-i18n="footer.rights">ALL RIGHTS RESERVED.</span>
+        </p>
+        <div class="d-flex align-items-center gap-2">
+          <span class="text-secondary" style="font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase;" data-i18n="footer.excellence">Designed for Excellence</span>
+          <div style="width: 32px; height: 1px; background: rgba(56, 189, 248, 0.3);"></div>
+        </div>
+      </div>
+      
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

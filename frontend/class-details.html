@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Details - Apex Fitness</title>
+  
+  
+  <meta name="description" content="Class Details - Apex Fitness">
+  <meta name="keywords" content="class, fitness, training, schedule, coaching">
+  
+  
+  <link rel="icon" type="image/png" href="images/favicon-apex.png">
+  
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/class-details.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="container">
+      <nav class="d-flex align-items-center justify-content-between" style="height: 64px;">
+        
+        
+        <a href="index.html" class="d-flex align-items-center gap-3 text-decoration-none">
+          <img src="images/logo-red.png" alt="Apex" class="logo">
+          <span class="text-white fs-5 tracking-tighter" style="font-family: 'Syncopate', sans-serif; font-weight: 700;">APEX.</span>
+        </a>
+        
+        
+        <div class="d-none d-md-flex align-items-center gap-4">
+          <a href="index.html#about" class="nav-link" data-i18n="nav.about">About</a>
+          <a href="index.html#pricing" class="nav-link" data-i18n="nav.pricing">Pricing</a>
+          <a href="index.html#classes" class="nav-link" data-i18n="nav.classes">Classes</a>
+          <a href="index.html#trainers" class="nav-link" data-i18n="nav.trainers">Trainers</a>
+          <a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+          
+          
+          <div class="lang-dropdown">
+            <button class="nav-link lang-btn border-0 bg-transparent">EN</button>
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item lang-option active" data-lang="en">English</button>
+              <div class="lang-dropdown-divider"></div>
+              <button class="lang-dropdown-item lang-option" data-lang="ar">العربية</button>
+            </div>
+          </div>
+
+          
+          <div id="profileHeaderSection" style="position: relative;">
+            <a href="login.html" id="loginLink" class="profile-link ms-2" title="Login / Sign Up">
+              <svg class="profile-icon-svg" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 4-7 8-7s8 3 8 7" />
+              </svg>
+            </a>
+            <button id="profileIconBtn" class="profile-link ms-2" style="display: none; background: none; border: none; cursor: pointer; padding: 0;">
+              <i class="bi bi-person-circle" style="font-size: 24px; color: white;"></i>
+            </button>
+            <div id="profileDropdown" class="profile-dropdown-menu" style="display: none; position: absolute; top: 110%; right: 0; background: rgba(0, 0, 0, 0.95); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; min-width: 180px; z-index: 1000;">
+              <a href="profile.html" style="display: block; padding: 12px 20px; color: white; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+                <span id="navUsername" style="font-weight: 700;"></span>
+                <span style="opacity: .6;">Profile</span>
+              </a>
+              <button id="logoutHeaderBtn" style="display: block; width: 100%; padding: 12px 20px; background: none; border: none; color: #ff0000; text-align: left; cursor: pointer; font-size: 0.9rem;">Logout</button>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="d-flex d-md-none align-items-center gap-3">
+          <div class="lang-dropdown">
+            <button class="nav-link lang-btn border-0 bg-transparent">EN</button>
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item lang-option active" data-lang="en">EN</button>
+              <div class="lang-dropdown-divider"></div>
+              <button class="lang-dropdown-item lang-option" data-lang="ar">AR</button>
+            </div>
+          </div>
+
+          <button id="mobileMenuBtn" class="btn text-white p-0 border-0">
+            <i class="bi bi-list" style="font-size: 28px;"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  
+  <main class="class-details-main">
+    
+    
+    <section class="class-hero">
+      <div class="class-hero-bg"></div>
+      <div class="container">
+        <div class="class-hero-content">
+          
+          <div class="back-link-container">
+            <a href="index.html" class="back-link-hero" data-i18n="nav.backHome">← BACK HOME</a>
+          </div>
+          <div class="class-image-wrapper">
+            <a href="#" id="classImageLink" class="class-image-link">
+              <div class="class-image-container">
+                <img id="classImage" src="" alt="Class" class="class-image">
+                <div class="class-image-overlay"></div>
+                <div class="class-badge" id="classBadge">
+                  <i class="bi bi-lightning-charge"></i>
+                  <span id="classLevel">Loading...</span>
+                </div>
+              </div>
+            </a>
+          </div>
+          
+          <div class="class-hero-info">
+            <div class="class-header-content">
+              <p class="class-category" id="classCategory">Loading...</p>
+              <h1 class="class-name" id="className">Loading class details...</h1>
+              
+              <p class="class-session-meta text-secondary small mb-3" id="classSessionMeta"></p>
+
+              <div class="class-stats">
+                <div class="stat-item">
+                  <i class="bi bi-clock"></i>
+                  <div class="stat-item-text">
+                    <span class="stat-caption">Duration</span>
+                    <span id="classDuration">—</span>
+                  </div>
+                </div>
+                <div class="stat-item">
+                  <i class="bi bi-flag"></i>
+                  <div class="stat-item-text">
+                    <span class="stat-caption">Status</span>
+                    <span id="classStatus">—</span>
+                  </div>
+                </div>
+                <div class="stat-item">
+                  <i class="bi bi-people"></i>
+                  <div class="stat-item-text">
+                    <span class="stat-caption">Enrollment</span>
+                    <span id="classCapacity">—</span>
+                  </div>
+                </div>
+              </div>
+              
+              <p class="class-description" id="classDescription">Loading class description...</p>
+              
+              <div class="class-actions">
+                <button type="button" id="heroJoinNowBtn" class="btn-primary" data-i18n="class.joinNow">JOIN NOW</button>
+                <button class="btn-secondary" data-i18n="class.learnMore">LEARN MORE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="class-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title" data-i18n="class.instructor">YOUR INSTRUCTOR</h2>
+        </div>
+        
+        <div class="trainer-spotlight">
+          <div class="trainer-spotlight-image">
+            <a href="#" id="trainerLink" class="trainer-link">
+              <img id="trainerImage" src="" alt="Trainer" class="trainer-img">
+              <div class="trainer-overlay">
+                <span class="view-profile-badge" data-i18n="class.viewProfile">View Profile</span>
+              </div>
+            </a>
+          </div>
+          
+          <div class="trainer-spotlight-info">
+            <h3 id="trainerName" class="trainer-name">Loading...</h3>
+            <p id="trainerSpecialty" class="trainer-specialty">Loading...</p>
+            <p id="trainerContactLine" class="trainer-contact small text-secondary mb-2"></p>
+            <p id="trainerBio" class="trainer-bio">Loading trainer bio...</p>
+            
+            <div class="trainer-highlights">
+              <div class="highlight-item">
+                <i class="bi bi-graph-up-arrow"></i>
+                <div class="highlight-item-text">
+                  <span class="highlight-caption">Years exp.</span>
+                  <span id="trainerHighlightExp">—</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="bi bi-telephone-fill"></i>
+                <div class="highlight-item-text">
+                  <span class="highlight-caption">Phone</span>
+                  <span id="trainerHighlightPhone">—</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="bi bi-envelope-fill"></i>
+                <div class="highlight-item-text">
+                  <span class="highlight-caption">Email</span>
+                  <span id="trainerHighlightEmail">—</span>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" id="trainerProfileLink" class="trainer-profile-btn" data-i18n="class.viewProfile">VIEW FULL PROFILE →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer class="footer">
+    <div class="footer-bg-decoration"></div>
+    
+    <div class="container footer-content">
+      <div class="footer-grid">
+        
+        
+        <div class="footer-brand">
+          <a href="index.html" class="d-flex align-items-center gap-3 text-decoration-none mb-4">
+            <img src="images/logo-red.png" alt="Apex" class="logo" style="height: 36px;">
+            <span class="text-white fs-5 tracking-tighter" style="font-family: 'Syncopate', sans-serif; font-weight: 700;">APEX.</span>
+          </a>
+          <p class="text-secondary mb-4" style="font-size: 0.875rem; line-height: 1.75;" data-i18n="footer.description">
+            The premier fitness destination. We provide elite equipment, world-class trainers, and a community that pushes you to be your absolute best.
+          </p>
+        </div>
+        
+        
+        <div class="footer-links-wrapper">
+          <div>
+            <h4 class="footer-heading" data-i18n="footer.navigation">NAVIGATION</h4>
+            <ul class="footer-links">
+              <li class="footer-link-item">
+                <a href="index.html#about" class="footer-link" data-i18n="footer.about">About Us</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="index.html#classes" class="footer-link" data-i18n="nav.classes">Classes</a>
+              </li>
+              <li class="footer-link-item">
+                <a href="index.html#trainers" class="footer-link" data-i18n="nav.trainers">Trainers</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.rights">© 2024 Apex Fitness. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  
+</body>
+<script src="js/main.js"></script>
+</html>
